@@ -169,6 +169,15 @@ Every section has stories with light and dark themes, at
   its MCP server (`/mcp` on the same host) is registered in `.mcp.json` as
   `storybook-chromatic`, so agents get component docs without a local Storybook.
 
+## Use with AI tools
+
+`.mcp.json` registers two Storybook MCP servers for Claude Code, so an agent can look up components, props and stories instead of guessing them:
+
+- `storybook`: `http://localhost:6006/mcp`, while `pnpm storybook` runs.
+- `storybook-chromatic`: the Storybook published from `main` on Chromatic, with no local server needed.
+
+Every section page also has *Copy AI prompt* and *Copy MCP install* buttons for agents that run the shadcn MCP server. [CLAUDE.md](CLAUDE.md) lists the rules an agent follows in this repo.
+
 ## Heroes
 
 Eleven heroes, each in a **plain** version (CSS only, renders as a server component,
