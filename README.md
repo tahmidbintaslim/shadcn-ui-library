@@ -126,10 +126,10 @@ The source is `docs/architecture.excalidraw` (open it at [excalidraw.com](https:
 
 ### Prerequisites
 
-- Node.js 22 (22.13 or later), 24, or 26 and later (CI uses Node 22). This is
-  the `engines` range in `package.json`. Vitest 5 does not run on Node 20,
-  which reached end of life in April 2026, or on Node 23 and 25, and jsdom 29
-  needs 22.13 or later on the 22 line.
+- Node.js 22 (22.22.2 or later), 24 (24.15 or later), or 26 and later (CI
+  uses Node 22). This is the `engines` range in `package.json`, set by jsdom 31.
+  Vitest 5 does not run on Node 20, which reached end of life in April 2026, or
+  on Node 23 and 25.
 - pnpm 10.34.6. The version is pinned in `package.json`, and
   `corepack enable` installs it for you.
 

@@ -5,7 +5,7 @@ request must pass, and how a card is laid out.
 
 ## Setup
 
-You need Node.js 22 (22.13 or later), 24, or 26 and later, and pnpm. Use pnpm
+You need Node.js 22 (22.22.2 or later), 24 (24.15 or later), or 26 and later, and pnpm. Use pnpm
 only: the lockfile and the security overrides in `pnpm-workspace.yaml` are pnpm's,
 and npm ignores them.
 
