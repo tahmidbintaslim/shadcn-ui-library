@@ -17,10 +17,10 @@ shadcn CLI directly: `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-
 
 - [x] `@tapas-ui/cli` published and `npx @tapas-ui/cli list` works
 - [x] GitHub About box: description, website, topics
-- [x] Product Hunt launch 1347435 is scheduled for Saturday, Dec 19 at 3:01 PM Bangkok (8:01 AM UTC / 12:01 AM Pacific).
+- [x] Product Hunt launch 1347435 is scheduled for Wednesday, Dec 23 at 3:01 PM Bangkok (8:01 AM UTC / 12:01 AM Pacific).
 - [ ] Chromatic baselines accepted
 - [ ] Quick look on a real iPhone
-- [ ] At go-live, verify the live Product Hunt link. Follow the [current Product Hunt launch kit](marketing/product-hunt-launch-kit.md) for the shared Sorbet UI / Tapas UI run sheet and the 3:20 PM Bangkok Tapas promo slot.
+- [ ] At go-live, verify the live Product Hunt link. Follow the [current Product Hunt launch kit](marketing/product-hunt-launch-kit.md) for Wednesday’s plan and the 3:20 PM Bangkok Tapas promo slot.
 - [ ] Block 2–3 hours to answer every comment; that matters more than the post
 
 ---
