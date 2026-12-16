@@ -1,6 +1,18 @@
-# Tapas UI
+<div align="center">
+  <a href="https://tapasui.tahmid.space"><img src="src/app/icon.svg" alt="" width="72" height="72"></a>
+  <h1>Tapas UI</h1>
+  <p><strong>Launch pages that actually work.</strong></p>
+  <p>
+    <a href="https://tapasui.tahmid.space">Website</a> ·
+    <a href="https://tapasui.tahmid.space/docs/sections">Sections</a> ·
+    <a href="https://tapasui.tahmid.space/templates">Templates</a> ·
+    <a href="https://tapasui.tahmid.space/themes">Theme builder</a> ·
+    <a href="https://tapasui.tahmid.space/storybook">Storybook</a> ·
+    <a href="https://www.npmjs.com/package/@tapas-ui/cli">npm CLI</a>
+  </p>
+</div>
 
-Launch pages that actually work: free waitlist, pricing and checkout sections
+Free waitlist, pricing and checkout sections
 for Next.js, wired up and ready to ship. Built with React, TypeScript and
 Tailwind CSS on top of [shadcn/ui](https://ui.shadcn.com/). The forms store
 emails, the pricing buttons take a checkout link, and every section is
@@ -12,10 +24,8 @@ accessible and uses your theme.
 [![Website](https://img.shields.io/badge/site-tapasui.tahmid.space-f5a524)](https://tapasui.tahmid.space)
 [![Storybook](https://img.shields.io/badge/Storybook-live-ff4785?logo=storybook&logoColor=white)](https://tapasui.tahmid.space/storybook)
 [![Chromatic](https://img.shields.io/badge/Chromatic-main-fc521f?logo=chromatic&logoColor=white)](https://main--6ae99ca63f1c63e2827218f8.chromatic.com)
-![Next.js 15.5](https://img.shields.io/badge/Next.js-15.5-black?logo=next.js)
+![Next.js 16.4](https://img.shields.io/badge/Next.js-16.4-black?logo=next.js)
 ![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
-
-**Site and docs:** https://tapasui.tahmid.space
 
 60 copy-paste sections (heroes, pricing, proof, features, effects, product
 story, navigation and cards), almost all with an optional motion version, plus
@@ -80,7 +90,7 @@ in [Accessibility](https://tapasui.tahmid.space/docs/accessibility).
 
 | Area | Choice |
 | --- | --- |
-| Framework | Next.js 15.5 (App Router, every page prerendered as static HTML) |
+| Framework | Next.js 16.4 (App Router, every page prerendered as static HTML) |
 | UI | React 19, shadcn/ui primitives (new-york style), Radix UI Slot and Tabs |
 | Styling | Tailwind CSS 4, `tailwind-merge`, `class-variance-authority`, `next-themes` |
 | Icons and motion | lucide-react, [`motion`](https://motion.dev) (motion versions only) |
