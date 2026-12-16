@@ -365,9 +365,10 @@ to the project). Vercel detects Next.js and runs
 
 - `RESEND_API_KEY` and `RESEND_SEGMENT_ID`, used by the demo sites' waitlist
   route; without them the route still answers, it just stores nothing.
-- `NEXT_PUBLIC_SENTRY_DSN`: Sentry error monitoring and 10% tracing for the
-  docs site (`src/instrumentation.ts`, `src/instrumentation-client.ts`). Unset,
-  Sentry never starts. Sections and templates in the registry never import it.
+- `NEXT_PUBLIC_SENTRY_DSN`: Sentry (`@sentry/react`, browser only) error
+  monitoring and 10% tracing for the docs site, production builds only
+  (`src/instrumentation-client.ts`). Unset, Sentry never starts. Sections and
+  templates in the registry never import it.
 - `NEXT_PUBLIC_CLARITY_PROJECT_ID`: Microsoft Clarity, production builds only,
   loaded after the page finishes loading. Unset, no script loads.
 

@@ -1,5 +1,4 @@
 import type { NextConfig } from "next";
-import { withSentryConfig } from "@sentry/nextjs/config";
 
 const nextConfig: NextConfig = {
   // The old gallery pages moved into the docs; keep their links working.
@@ -16,9 +15,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-// Bundles the server runtime pieces Sentry needs. No source-map upload yet (needs an auth token).
-export default withSentryConfig(nextConfig, {
-  silent: !process.env.CI,
-  telemetry: false,
-  sourcemaps: { disable: true },
-});
+export default nextConfig;
