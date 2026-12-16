@@ -3,7 +3,7 @@
 > Product Hunt launch kit: plan, social posts and marketing copy. Copied on Dec 15, 2026 from the working doc (https://claude.ai/artifact/2BSDntX3Sm2LvvVtNPPd2q), which may be newer. Drafts only: nothing here has been posted.
 > This repo also has `docs/launch-kit.md` with earlier launch copy; this kit is the Product Hunt plan for December.
 
-Schedule verified Dec 16, 2026 · Product Hunt launch: Saturday, Dec 19 at 3:01 PM Bangkok (8:01 AM UTC / 12:01 AM Pacific). The Product Hunt day ends Sunday, Dec 20 at 2:59 PM Bangkok.
+Schedule verified Dec 16, 2026 · Product Hunt launch: Wednesday, Dec 23 at 3:01 PM Bangkok (8:01 AM UTC / 12:01 AM Pacific). The Product Hunt day ends Thursday, Dec 24 at 2:59 PM Bangkok.
 
 Nothing here has been posted or sent. Every post below is a draft for you to edit.
 
@@ -15,34 +15,34 @@ Nothing here has been posted or sent. Every post below is a draft for you to edi
 
 ## Launch-day plan (Bangkok time)
 
-### Friday, Dec 18
+### Tuesday, Dec 22
 
-- Prepare the Tapas UI drafts and assets. Sorbet UI and Tapas UI go live together on Saturday; don't reuse an earlier Sorbet thank-you or teaser as a handoff.
-- Reuse your Sorbet contact list, and add people who build landing pages or side projects.
+- Prepare the Tapas UI drafts and assets for Wednesday. Keep Tuesday’s go-anything launch separate.
+- Make a short list of people who build landing pages or side projects.
 
-### Saturday, Dec 19
+### Wednesday, Dec 23
 
 - **2:45 PM:** be ready with posts open.
-- **3:01 PM, live:** Check both Tapas UI and Sorbet UI on Product Hunt. Verify the maker comments and links, then paste each product's own live link into its drafts.
-- **3:20 PM:** Post Tapas UI on LinkedIn and X after the Sorbet UI posts at 3:05 PM. Send Tapas-specific personal messages only where relevant.
-- **3:30 PM to 6 PM:** Sweep Product Hunt comments for both launches together.
-- **8 PM to 9 PM:** Post the Tapas X follow-up at 8:20 PM, then do one shared comment sweep. Choose at most one optional launch-day community post for Tapas.
-- **Before signing off:** Check both Product Hunt pages for unanswered comments.
+- **3:01 PM, live:** Open Tapas UI on Product Hunt, verify the maker comment and product links, then paste the live link into the drafts.
+- **3:20 PM:** Post Tapas UI on LinkedIn and X. Send Tapas-specific personal messages only where relevant.
+- **3:30 PM to 6 PM:** Check Tapas UI’s Product Hunt page and answer comments.
+- **8 PM to 9 PM:** Post the Tapas X follow-up at 8:20 PM and check for new comments. Choose at most one optional launch-day community post.
+- **Before signing off:** Check Tapas UI’s Product Hunt page for unanswered comments.
 
-### Sunday, Dec 20
+### Thursday, Dec 24
 
 - **7 AM to 9 AM:** catch up on comments.
-- **Evening:** Post the Tapas UI thank-you after the Product Hunt day closes at 2:59 PM. UML Studio goes live at 3:01 PM.
+- **After 2:59 PM:** Post the Tapas UI thank-you after its Product Hunt day closes.
 
 ### The week after
 
 - Add the Product Hunt badge to the README and site.
-- If using r/webdev Showoff Saturday, choose Tapas UI for the Dec 19 slot; don't post both Tapas and Sorbet there.
+- If using r/webdev Showoff Saturday, treat it as a separate post-launch follow-up, not a Wednesday launch announcement.
 - Since Tapas UI installs through the shadcn MCP server, mention it in shadcn community spaces where self-promotion is allowed.
 
 ## Social posts
 
-### LinkedIn launch post (Saturday, Dec 19 at 3:20 PM)
+### LinkedIn launch post (Wednesday, Dec 23 at 3:20 PM)
 
 Tapas UI is live on Product Hunt today.
 
@@ -56,7 +56,7 @@ Free, MIT licensed, no account. Which section is missing for your next launch? \
 
 Image: a full waitlist page built only from Tapas sections.
 
-### X thread (Saturday, Dec 19 at 3:20 PM)
+### X thread (Wednesday, Dec 23 at 3:20 PM)
 
 1. Tapas UI is live on Product Hunt: 60 launch-page sections for Next.js and shadcn/ui. \[Product Hunt link\] (attach a page screenshot)
 2. I kept rebuilding the same page for every side project: waitlist, pricing, FAQ, proof. So I built it once.
@@ -64,7 +64,7 @@ Image: a full waitlist page built only from Tapas sections.
 4. One command and the source is in your repo, styled by the theme you already use: npx shadcn@latest add, or npx @tapas-ui/cli add hero-waitlist.
 5. Free, MIT, no account. Tell me which section you need next.
 
-### X follow-up (Saturday, Dec 19 at 8:20 PM)
+### X follow-up (Wednesday, Dec 23 at 8:20 PM)
 
 Shipping something in January? Tapas UI gives you a working launch page for Next.js and shadcn/ui, waitlist included. It's on Product Hunt today. \[Product Hunt link\]
 
@@ -80,7 +80,7 @@ Title: I open-sourced 60 launch-page sections for Next.js and shadcn/ui
 
 Body: I got tired of rebuilding waitlists, pricing tables and FAQs for each side project, so I made them once. Tapas UI has 60 sections and 6 page templates that install with the shadcn CLI, so the code lives in your repo and follows your theme. Most sections have a motion version that respects reduced motion. MIT, no account. What section would you add? GitHub: github.com/tahmidbintaslim/tapas-ui
 
-### Thank-you post (Sunday, Dec 20 evening)
+### Thank-you post (Thursday, Dec 24 after 2:59 PM)
 
 Tapas UI's Product Hunt day is done. Thank you to everyone who tried a section or told me what's missing. \[Top request from comments\] is next on my list.
 
