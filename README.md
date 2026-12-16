@@ -106,6 +106,12 @@ in [Accessibility](https://tapasui.tahmid.space/docs/accessibility).
   `--success`. The site's own `--brand`, `--saffron`, `--paprika` and `--olive`
   never appear in sections.
 
+## Architecture
+
+![Tapas UI architecture](docs/architecture.svg)
+
+The source is `docs/architecture.excalidraw` (open it at [excalidraw.com](https://excalidraw.com)).
+
 ## Getting started
 
 ### Prerequisites
@@ -129,8 +135,8 @@ pnpm dev
 
 Then open the URL that `pnpm dev` prints (http://localhost:3000 by default).
 
-The site needs no environment variables, so there is no `.env.example`. The
-demo sites' waitlist forms store emails only when `RESEND_API_KEY` and
+The site needs no environment variables; `.env.example` lists the optional
+ones. The demo sites' waitlist forms store emails only when `RESEND_API_KEY` and
 `RESEND_SEGMENT_ID` are set (see [Deployment](#deployment)); without them they
 run in demo mode. To opt
 out of Next.js telemetry, set `NEXT_TELEMETRY_DISABLED=1`.
@@ -364,9 +370,16 @@ The demo is deployed on Vercel (project `tapas-ui`) through Vercel's
 GitHub integration: pushes to `main` update https://tapasui.tahmid.space
 and each pull request gets a preview URL (it needs a Vercel login with access
 to the project). Vercel detects Next.js and runs
-`pnpm install` and `pnpm build`. The only environment variables are
-`RESEND_API_KEY` and `RESEND_SEGMENT_ID`, used by the demo sites' waitlist
-route; without them the route still answers, it just stores nothing.
+`pnpm install` and `pnpm build`. All environment variables are optional:
+
+- `RESEND_API_KEY` and `RESEND_SEGMENT_ID`, used by the demo sites' waitlist
+  route; without them the route still answers, it just stores nothing.
+- `NEXT_PUBLIC_SENTRY_DSN`: Sentry (`@sentry/react`, browser only) error
+  monitoring and 10% tracing for the docs site, production builds only
+  (`src/instrumentation-client.ts`). Unset, Sentry never starts. Sections and
+  templates in the registry never import it.
+- `NEXT_PUBLIC_CLARITY_PROJECT_ID`: Microsoft Clarity, production builds only,
+  loaded after the page finishes loading. Unset, no script loads.
 
 To run the production build anywhere else:
 
