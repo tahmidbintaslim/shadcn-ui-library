@@ -14,7 +14,7 @@ section), and the steps to reproduce it. You will get a reply on the advisory.
 
 - The npm CLI [`@tapas-ui/cli`](https://www.npmjs.com/package/@tapas-ui/cli) (`packages/tapasui`).
 - The sections and templates installed from the registry (`registry.json`, `src/components/**`).
-- The site at https://tapasui.tahmid.space, including the demo sites' waitlist routes
+- The site at https://tapas.tahmid.space, including the demo sites' waitlist routes
   (`src/app/examples/**/api/waitlist`).
 
 Copied sections become your code: once installed, keeping them patched is up to your

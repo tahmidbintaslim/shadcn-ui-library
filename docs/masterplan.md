@@ -14,7 +14,7 @@ Owner's plan, adopted 2026-11-08. Status notes in *italics*.
 - **Plain and motion:** 44 sections ship plain (server-rendered, no animation runtime); 35 also have a
   motion version. *Done.*
 - **Distribution:** sections install with the shadcn CLI from the static registry at
-  `https://tapasui.tahmid.space/r/<name>.json`, or as `@tapas/<name>` through the shadcn MCP server.
+  `https://tapas.tahmid.space/r/<name>.json`, or as `@tapas/<name>` through the shadcn MCP server.
   *GitHub-registry install (`shadcn add owner/repo/...`) was not adopted: unverified, and the static
   registry already needs no server.*
 - **Working stubs, no Tapas backend:** waitlist forms post to the user's own endpoint (the demo uses a

@@ -4,12 +4,12 @@ Ready-to-paste copy for launch day. Everything here is true of the repo today:
 60 sections (57 with a motion version), 6 page templates, 3 demo sites, a theme
 builder, MIT licensed. Do not add user counts, stars or benchmarks we do not have.
 
-**Links:** site https://tapasui.tahmid.space · repo https://github.com/tahmidbintaslim/tapas-ui
-· theme builder https://tapasui.tahmid.space/themes · sections https://tapasui.tahmid.space/docs/sections
+**Links:** site https://tapas.tahmid.space · repo https://github.com/tahmidbintaslim/tapas-ui
+· theme builder https://tapas.tahmid.space/themes · sections https://tapas.tahmid.space/docs/sections
 
 **Install line (works today):**
 `npx @tapas-ui/cli add hero-waitlist pricing-table` (npm, Node 22+), or with the
-shadcn CLI directly: `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-waitlist.json`.
+shadcn CLI directly: `npx shadcn@latest add https://tapas.tahmid.space/r/hero-waitlist.json`.
 
 ---
 
@@ -66,7 +66,7 @@ code into your repo. There are 6 page templates, 3 fictional demo sites built
 only from the sections, and a theme builder that maps OKLCH colors into sRGB and
 adjusts lightness until text on the accent passes WCAG AA.
 
-Site: https://tapasui.tahmid.space – Code (MIT): https://github.com/tahmidbintaslim/tapas-ui
+Site: https://tapas.tahmid.space – Code (MIT): https://github.com/tahmidbintaslim/tapas-ui
 
 Feedback on the API and on what's missing is very welcome.
 
@@ -92,13 +92,13 @@ Launch pages that actually work.
 60 free sections for Next.js + shadcn/ui: the waitlist stores emails, pricing
 takes a checkout link, every section is accessible and uses your theme.
 MIT. Copy them in with the shadcn CLI.
-https://tapasui.tahmid.space
+https://tapas.tahmid.space
 
 **Post 2 (theme builder GIF):** Pick an accent, see real sections in your theme,
 copy one globals.css. It adjusts lightness so text on your accent always passes
-WCAG AA. https://tapasui.tahmid.space/themes
+WCAG AA. https://tapas.tahmid.space/themes
 
-**Post 3 (code):** `npx shadcn@latest add https://tapasui.tahmid.space/r/pricing-table.json`
+**Post 3 (code):** `npx shadcn@latest add https://tapas.tahmid.space/r/pricing-table.json`
 Monthly/yearly switch that works without JavaScript.
 
 ---

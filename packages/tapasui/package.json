@@ -1,9 +1,9 @@
 {
   "name": "@tapas-ui/cli",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Add Tapas UI launch-page sections (waitlist, pricing, heroes and more) to your shadcn/ui project.",
   "keywords": ["shadcn", "shadcn-ui", "registry", "landing-page", "nextjs", "tailwindcss", "react", "cli"],
-  "homepage": "https://tapasui.tahmid.space",
+  "homepage": "https://tapas.tahmid.space",
   "bugs": "https://github.com/tahmidbintaslim/tapas-ui/issues",
   "repository": {
     "type": "git",

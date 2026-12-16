@@ -23,7 +23,7 @@ jobs:
         run: |
           gh repo edit "$REPO" \
             --description "Launch pages that actually work: free waitlist, pricing and hero sections for Next.js and shadcn/ui." \
-            --homepage "https://tapasui.tahmid.space" \
+            --homepage "https://tapas.tahmid.space" \
             --add-topic shadcn --add-topic shadcn-ui --add-topic nextjs --add-topic react \
             --add-topic tailwindcss --add-topic landing-page --add-topic components \
             --add-topic registry --add-topic waitlist --add-topic pricing

@@ -76,7 +76,7 @@ function showcaseSteps() {
         <TerminalDemoMotion
           label="Terminal"
           lines={[
-            { kind: "command", text: "npx shadcn@latest add https://tapasui.tahmid.space/r/hero-waitlist.json" },
+            { kind: "command", text: "npx shadcn@latest add https://tapas.tahmid.space/r/hero-waitlist.json" },
             { kind: "output", text: "✔ Checking registry." },
             { kind: "output", text: "✔ Installing dependencies." },
             { kind: "output", text: "✔ Installed hero-waitlist" },
@@ -152,7 +152,7 @@ export default function Home() {
           "@type": "SoftwareSourceCode",
           name: "Tapas UI",
           description: "Free, open-source launch page sections for Next.js and shadcn/ui: waitlist, pricing and checkout, wired up.",
-          url: "https://tapasui.tahmid.space",
+          url: "https://tapas.tahmid.space",
           codeRepository: GITHUB_URL,
           programmingLanguage: ["TypeScript", "React"],
           license: "https://opensource.org/licenses/MIT",
