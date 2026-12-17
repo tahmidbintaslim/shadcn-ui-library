@@ -6,7 +6,7 @@ describe("copy prompts", () => {
 
   it("AI prompt names the section, the exact install command and the usage", () => {
     expect(p).toContain("Pricing table");
-    expect(p).toContain("npx shadcn@latest add https://tapasui.tahmid.space/r/pricing-table.json");
+    expect(p).toContain("npx shadcn@latest add https://tapas.tahmid.space/r/pricing-table.json");
     expect(p).toContain("<PricingTable plans={plans} />");
   });
 
@@ -19,12 +19,12 @@ describe("copy prompts", () => {
     const m = mcpPrompt("hero");
     expect(REGISTRY_NAMESPACE).toBe("@tapas");
     expect(m).toContain("@tapas/hero");
-    expect(m).toContain('"@tapas": "https://tapasui.tahmid.space/r/{name}.json"');
+    expect(m).toContain('"@tapas": "https://tapas.tahmid.space/r/{name}.json"');
   });
 
   it("without usage, the prompt points to the plain section's docs page", () => {
     const q = aiPrompt({ slug: "faq-motion", title: "FAQ (motion)" });
-    expect(q).toContain("https://tapasui.tahmid.space/docs/sections/faq");
+    expect(q).toContain("https://tapas.tahmid.space/docs/sections/faq");
     expect(q).not.toContain("faq-motion\nIts");
   });
 });

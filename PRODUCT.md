@@ -10,7 +10,7 @@ web
 Primary: indie SaaS founders and indie hackers building on Next.js + shadcn/ui. They have a working product (or a weekend prototype) and need a credible marketing/landing site fast, without a designer and without fighting a heavy animation library. They evaluate by copying one section in, checking it matches their shadcn theme, and shipping.
 
 ## Product Purpose
-Tapas UI is a free, open-source collection of copy-paste landing-page sections ("small plates") and full page templates, installed with the shadcn CLI (`npx shadcn@latest add https://tapasui.tahmid.space/r/<name>.json`). The user owns the code. Success over the next three months is open-source growth: GitHub stars, real installs, and outside contributors. Paid Pro templates may come later, after traction; nothing is sold today.
+Tapas UI is a free, open-source collection of copy-paste landing-page sections ("small plates") and full page templates, installed with the shadcn CLI (`npx shadcn@latest add https://tapas.tahmid.space/r/<name>.json`). The user owns the code. Success over the next three months is open-source growth: GitHub stars, real installs, and outside contributors. Paid Pro templates may come later, after traction; nothing is sold today.
 
 ## Positioning
 Between shadcn/ui blocks (app UI, plain) and animation-first libraries such as Aceternity UI and Magic UI (flashy, harder to theme). Tapas sections are marketing-focused, inherit the user's shadcn theme tokens, stay accessible, and render as server components by default.
@@ -18,7 +18,7 @@ Between shadcn/ui blocks (app UI, plain) and animation-first libraries such as A
 ## Operating Context
 - Install via shadcn registry JSON served from `public/r/*.json` (built by `shadcn build`).
 - Users run Next.js App Router with Tailwind and shadcn tokens (`--primary`, `--muted`, etc.).
-- Docs and previews live on the Tapas site (`/docs/sections`, `/templates`, `/themes`); repo `tahmidbintaslim/tapas-ui`, deployed on Vercel at `tapasui.tahmid.space`.
+- Docs and previews live on the Tapas site (`/docs/sections`, `/templates`, `/themes`); repo `tahmidbintaslim/tapas-ui`, deployed on Vercel at `tapas.tahmid.space`.
 
 ## Capabilities and Constraints
 - Today: 60 sections (11 heroes, 43 landing blocks, 6 cards), 57 with a motion version; 6 page templates; 3 demo sites; a theme builder.
@@ -32,7 +32,7 @@ Between shadcn/ui blocks (app UI, plain) and animation-first libraries such as A
 - MIT license.
 
 ## Evidence on Hand
-- Live registry install verified (`npx shadcn add https://tapasui.tahmid.space/r/hero.json`).
+- Live registry install verified (`npx shadcn add https://tapas.tahmid.space/r/hero.json`).
 - No testimonials, user counts, logos of customers, or download numbers exist yet. Do not fabricate any.
 
 ## Product Principles

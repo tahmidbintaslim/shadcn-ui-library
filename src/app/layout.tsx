@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   ],
   creator: "Tahmid Bin Taslim Rafi",
   // The deployed demo. Update this when the Vercel project or domain is renamed.
-  metadataBase: new URL("https://tapasui.tahmid.space"),
+  metadataBase: new URL("https://tapas.tahmid.space"),
   openGraph: {
     title: "Tapas UI: launch pages that actually work",
     description:

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { TEMPLATES } from "./_site/templates";
 import { DOC_PAGES } from "./docs/_pages";
 
-const BASE = "https://tapasui.tahmid.space";
+const BASE = "https://tapas.tahmid.space";
 
 /** Public pages only; the fictional /examples demos stay out. */
 export default function sitemap(): MetadataRoute.Sitemap {

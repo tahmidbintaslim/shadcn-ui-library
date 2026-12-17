@@ -116,7 +116,7 @@ export const PLAYGROUND: Entry[] = [
         titleAs: "h2" as const,
         title: "Install it in one line",
         command:
-          "npx shadcn@latest add https://tapasui.tahmid.space/r/hero.json",
+          "npx shadcn@latest add https://tapas.tahmid.space/r/hero.json",
         className: c,
       };
       return v === "motion" ? (
@@ -127,7 +127,7 @@ export const PLAYGROUND: Entry[] = [
     },
     propLines: [
       'title="Install it in one line"',
-      'command="npx shadcn@latest add https://tapasui.tahmid.space/r/hero.json"',
+      'command="npx shadcn@latest add https://tapas.tahmid.space/r/hero.json"',
     ],
   },
   {

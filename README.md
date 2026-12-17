@@ -1,6 +1,18 @@
-# Tapas UI
+<div align="center">
+  <a href="https://tapas.tahmid.space"><img src="src/app/icon.svg" alt="" width="72" height="72"></a>
+  <h1>Tapas UI</h1>
+  <p><strong>Launch pages that actually work.</strong></p>
+  <p>
+    <a href="https://tapas.tahmid.space">Website</a> ·
+    <a href="https://tapas.tahmid.space/docs/sections">Sections</a> ·
+    <a href="https://tapas.tahmid.space/templates">Templates</a> ·
+    <a href="https://tapas.tahmid.space/themes">Theme builder</a> ·
+    <a href="https://tapas.tahmid.space/storybook">Storybook</a> ·
+    <a href="https://www.npmjs.com/package/@tapas-ui/cli">npm CLI</a>
+  </p>
+</div>
 
-Launch pages that actually work: free waitlist, pricing and checkout sections
+Free waitlist, pricing and checkout sections
 for Next.js, wired up and ready to ship. Built with React, TypeScript and
 Tailwind CSS on top of [shadcn/ui](https://ui.shadcn.com/). The forms store
 emails, the pricing buttons take a checkout link, and every section is
@@ -9,13 +21,11 @@ accessible and uses your theme.
 [![CI](https://github.com/tahmidbintaslim/tapas-ui/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tahmidbintaslim/tapas-ui/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/@tapas-ui/cli?label=%40tapas-ui%2Fcli&logo=npm)](https://www.npmjs.com/package/@tapas-ui/cli)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Website](https://img.shields.io/badge/site-tapasui.tahmid.space-f5a524)](https://tapasui.tahmid.space)
-[![Storybook](https://img.shields.io/badge/Storybook-live-ff4785?logo=storybook&logoColor=white)](https://tapasui.tahmid.space/storybook)
+[![Website](https://img.shields.io/badge/site-tapas.tahmid.space-f5a524)](https://tapas.tahmid.space)
+[![Storybook](https://img.shields.io/badge/Storybook-live-ff4785?logo=storybook&logoColor=white)](https://tapas.tahmid.space/storybook)
 [![Chromatic](https://img.shields.io/badge/Chromatic-main-fc521f?logo=chromatic&logoColor=white)](https://main--6ae99ca63f1c63e2827218f8.chromatic.com)
-![Next.js 15.5](https://img.shields.io/badge/Next.js-15.5-black?logo=next.js)
+![Next.js 16.4](https://img.shields.io/badge/Next.js-16.4-black?logo=next.js)
 ![TypeScript 5](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
-
-**Site and docs:** https://tapasui.tahmid.space
 
 60 copy-paste sections (heroes, pricing, proof, features, effects, product
 story, navigation and cards), almost all with an optional motion version, plus
@@ -33,17 +43,17 @@ Each one installs with the shadcn CLI and lands in your repo as code you own.
 In a project that already has [shadcn/ui](https://ui.shadcn.com/docs/installation):
 
 ```bash
-npx shadcn@latest add https://tapasui.tahmid.space/r/hero-waitlist.json
+npx shadcn@latest add https://tapas.tahmid.space/r/hero-waitlist.json
 ```
 
-- **Short names:** add `"registries": { "@tapas": "https://tapasui.tahmid.space/r/{name}.json" }`
+- **Short names:** add `"registries": { "@tapas": "https://tapas.tahmid.space/r/{name}.json" }`
   to `components.json`, then `npx shadcn@latest add @tapas/pricing-table`.
 - **AI agents:** every section page has *Copy AI prompt* and *Copy MCP install*
   buttons for Claude Code, Cursor or any agent that runs the shadcn MCP server.
-  See [CLI & AI agents](https://tapasui.tahmid.space/docs/cli).
+  See [CLI & AI agents](https://tapas.tahmid.space/docs/cli).
 - **Your colors:** sections read your shadcn CSS variables. Pick an accent,
-  neutrals and radius in the [theme builder](https://tapasui.tahmid.space/themes)
-  and paste the CSS into `globals.css`; [Colors](https://tapasui.tahmid.space/docs/colors)
+  neutrals and radius in the [theme builder](https://tapas.tahmid.space/themes)
+  and paste the CSS into `globals.css`; [Colors](https://tapas.tahmid.space/docs/colors)
   lists every variable and where sections use it.
 - **npm CLI:** [`@tapas-ui/cli`](https://www.npmjs.com/package/@tapas-ui/cli)
   wraps the shadcn CLI. In your shadcn project, run
@@ -52,7 +62,7 @@ npx shadcn@latest add https://tapasui.tahmid.space/r/hero-waitlist.json
 
 ## Status
 
-- Live at https://tapasui.tahmid.space, deployed on Vercel from `main`.
+- Live at https://tapas.tahmid.space, deployed on Vercel from `main`.
   Sections install from the site's shadcn registry, directly with shadcn or
   through [the Tapas npm CLI](https://www.npmjs.com/package/@tapas-ui/cli).
 - CI runs lint, typecheck, unit tests and a production build on every push and
@@ -64,7 +74,7 @@ npx shadcn@latest add https://tapasui.tahmid.space/r/hero-waitlist.json
 ## Accessibility
 
 What every section aims for; the details per section are on its docs page and
-in [Accessibility](https://tapasui.tahmid.space/docs/accessibility).
+in [Accessibility](https://tapas.tahmid.space/docs/accessibility).
 
 - Semantic HTML first: real headings, lists, tables, `<details>` and forms
   that work without JavaScript.
@@ -80,7 +90,7 @@ in [Accessibility](https://tapasui.tahmid.space/docs/accessibility).
 
 | Area | Choice |
 | --- | --- |
-| Framework | Next.js 15.5 (App Router, every page prerendered as static HTML) |
+| Framework | Next.js 16.4 (App Router, every page prerendered as static HTML) |
 | UI | React 19, shadcn/ui primitives (new-york style), Radix UI Slot and Tabs |
 | Styling | Tailwind CSS 4, `tailwind-merge`, `class-variance-authority`, `next-themes` |
 | Icons and motion | lucide-react, [`motion`](https://motion.dev) (motion versions only) |
@@ -106,14 +116,20 @@ in [Accessibility](https://tapasui.tahmid.space/docs/accessibility).
   `--success`. The site's own `--brand`, `--saffron`, `--paprika` and `--olive`
   never appear in sections.
 
+## Architecture
+
+![Tapas UI architecture](docs/architecture.svg)
+
+The source is `docs/architecture.excalidraw` (open it at [excalidraw.com](https://excalidraw.com)).
+
 ## Getting started
 
 ### Prerequisites
 
-- Node.js 22 (22.13 or later), 24, or 26 and later (CI uses Node 22). This is
-  the `engines` range in `package.json`. Vitest 5 does not run on Node 20,
-  which reached end of life in April 2026, or on Node 23 and 25, and jsdom 29
-  needs 22.13 or later on the 22 line.
+- Node.js 22 (22.22.2 or later), 24 (24.15 or later), or 26 and later (CI
+  uses Node 22). This is the `engines` range in `package.json`, set by jsdom 31.
+  Vitest 5 does not run on Node 20, which reached end of life in April 2026, or
+  on Node 23 and 25.
 - pnpm 10.34.6. The version is pinned in `package.json`, and
   `corepack enable` installs it for you.
 
@@ -129,8 +145,8 @@ pnpm dev
 
 Then open the URL that `pnpm dev` prints (http://localhost:3000 by default).
 
-The site needs no environment variables, so there is no `.env.example`. The
-demo sites' waitlist forms store emails only when `RESEND_API_KEY` and
+The site needs no environment variables; `.env.example` lists the optional
+ones. The demo sites' waitlist forms store emails only when `RESEND_API_KEY` and
 `RESEND_SEGMENT_ID` are set (see [Deployment](#deployment)); without them they
 run in demo mode. To opt
 out of Next.js telemetry, set `NEXT_TELEMETRY_DISABLED=1`.
@@ -154,7 +170,7 @@ CI runs `pnpm install --frozen-lockfile`, `lint`, `typecheck`, `test` and
 ## Storybook
 
 Every section has stories with light and dark themes, at
-[tapasui.tahmid.space/storybook](https://tapasui.tahmid.space/storybook).
+[tapas.tahmid.space/storybook](https://tapas.tahmid.space/storybook).
 
 - **Design panel:** stories link to their frames in the
   [website Figma file](https://www.figma.com/design/gAmq9l9IOIKCbvxlWwGX4o)
@@ -169,26 +185,35 @@ Every section has stories with light and dark themes, at
   its MCP server (`/mcp` on the same host) is registered in `.mcp.json` as
   `storybook-chromatic`, so agents get component docs without a local Storybook.
 
+## Use with AI tools
+
+`.mcp.json` registers two Storybook MCP servers for Claude Code, so an agent can look up components, props and stories instead of guessing them:
+
+- `storybook`: `http://localhost:6006/mcp`, while `pnpm storybook` runs.
+- `storybook-chromatic`: the Storybook published from `main` on Chromatic, with no local server needed.
+
+Every section page also has *Copy AI prompt* and *Copy MCP install* buttons for agents that run the shadcn MCP server. [CLAUDE.md](CLAUDE.md) lists the rules an agent follows in this repo.
+
 ## Heroes
 
 Eleven heroes, each in a **plain** version (CSS only, renders as a server component,
 no extra packages) and a **motion** version (a client component built on
 [`motion`](https://motion.dev)). Preview them at
-[tapasui.tahmid.space/docs/sections](https://tapasui.tahmid.space/docs/sections).
+[tapas.tahmid.space/docs/sections](https://tapas.tahmid.space/docs/sections).
 
 | Hero | What it does | Plain | Motion |
 | --- | --- | --- | --- |
-| `hero` | Centered headline, badge and two links | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero.json` | `…/r/hero-motion.json` |
-| `hero-split` | Copy beside your product image or component | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-split.json` | `…/r/hero-split-motion.json` |
-| `hero-command` | Built around one copyable command | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-command.json` | `…/r/hero-command-motion.json` |
-| `hero-spotlight` | Grid canvas with a glow in your primary color | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-spotlight.json` | `…/r/hero-spotlight-motion.json` |
-| `hero-showcase` | Headline over a framed live component | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-showcase.json` | `…/r/hero-showcase-motion.json` |
-| `hero-waitlist` | Email signup that works without JavaScript | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-waitlist.json` | `…/r/hero-waitlist-motion.json` |
-| `hero-marquee` | Headline over an endless logo row | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-marquee.json` | `…/r/hero-marquee-motion.json` |
-| `hero-video` | Poster and video that never autoplays | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-video.json` | `…/r/hero-video-motion.json` |
-| `hero-theme-cycle` | The whole hero cycles through color themes | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-theme-cycle.json` | `…/r/hero-theme-cycle-motion.json` |
-| `hero-plates` | Sections stack into a page as you scroll | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-plates.json` | `…/r/hero-plates-motion.json` |
-| `hero-shader` | WebGL gradient in your primary color, with a CSS fallback and a pause button | `npx shadcn@latest add https://tapasui.tahmid.space/r/hero-shader.json` | `…/r/hero-shader-motion.json` |
+| `hero` | Centered headline, badge and two links | `npx shadcn@latest add https://tapas.tahmid.space/r/hero.json` | `…/r/hero-motion.json` |
+| `hero-split` | Copy beside your product image or component | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-split.json` | `…/r/hero-split-motion.json` |
+| `hero-command` | Built around one copyable command | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-command.json` | `…/r/hero-command-motion.json` |
+| `hero-spotlight` | Grid canvas with a glow in your primary color | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-spotlight.json` | `…/r/hero-spotlight-motion.json` |
+| `hero-showcase` | Headline over a framed live component | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-showcase.json` | `…/r/hero-showcase-motion.json` |
+| `hero-waitlist` | Email signup that works without JavaScript | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-waitlist.json` | `…/r/hero-waitlist-motion.json` |
+| `hero-marquee` | Headline over an endless logo row | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-marquee.json` | `…/r/hero-marquee-motion.json` |
+| `hero-video` | Poster and video that never autoplays | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-video.json` | `…/r/hero-video-motion.json` |
+| `hero-theme-cycle` | The whole hero cycles through color themes | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-theme-cycle.json` | `…/r/hero-theme-cycle-motion.json` |
+| `hero-plates` | Sections stack into a page as you scroll | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-plates.json` | `…/r/hero-plates-motion.json` |
+| `hero-shader` | WebGL gradient in your primary color, with a CSS fallback and a pause button | `npx shadcn@latest add https://tapas.tahmid.space/r/hero-shader.json` | `…/r/hero-shader-motion.json` |
 
 ### Plain and motion
 
@@ -204,9 +229,9 @@ no extra packages) and a **motion** version (a client component built on
 ## Sections
 
 60 sections: 11 heroes (above), 43 landing blocks and 6 cards. 57 of them also come in a motion version.
-Each installs with `npx shadcn@latest add https://tapasui.tahmid.space/r/<name>.json`
+Each installs with `npx shadcn@latest add https://tapas.tahmid.space/r/<name>.json`
 (add `-motion` for the motion version). Live previews, props and notes are at
-[tapasui.tahmid.space/docs/sections](https://tapasui.tahmid.space/docs/sections).
+[tapas.tahmid.space/docs/sections](https://tapas.tahmid.space/docs/sections).
 
 ### Marketing
 
@@ -315,16 +340,16 @@ theme, so they work in light and dark mode.
 
 6 free page templates built only from Tapas sections, each in a plain and
 a motion version. Browse them at
-[tapasui.tahmid.space/templates](https://tapasui.tahmid.space/templates).
+[tapas.tahmid.space/templates](https://tapas.tahmid.space/templates).
 
 | Template | Page | Plain | Motion |
 | --- | --- | --- | --- |
-| Template: SaaS landing page | A full SaaS landing page: split hero, logos, features, stats, testimonials, pricing, FAQ and CTA. Plain sections, no animation library. | `npx shadcn@latest add https://tapasui.tahmid.space/r/template-saas.json` | `…/r/template-saas-motion.json` |
-| Template: Waitlist page | A pre-launch page: floating navbar, waitlist hero, social proof, feature rows and FAQ. Plain sections, no animation library. | `npx shadcn@latest add https://tapasui.tahmid.space/r/template-waitlist.json` | `…/r/template-waitlist-motion.json` |
-| Template: AI product page | An AI product page: announcement bar, spotlight hero, steps, integrations, comparison and pricing. Plain sections, no animation library. | `npx shadcn@latest add https://tapasui.tahmid.space/r/template-ai.json` | `…/r/template-ai-motion.json` |
-| Template: Pricing page | A pricing page: short hero, pricing table, plan comparison, FAQ and CTA. Plain sections, no animation library. | `npx shadcn@latest add https://tapasui.tahmid.space/r/template-pricing.json` | `…/r/template-pricing-motion.json` |
-| Template: Changelog page | A changelog page: hero, dated release notes, recent blog posts and an email signup. Plain sections, no animation library. | `npx shadcn@latest add https://tapasui.tahmid.space/r/template-changelog.json` | `…/r/template-changelog-motion.json` |
-| Template: Mobile app page | A mobile app landing page: floating navbar, split hero with a phone shot, feature rows, testimonials and CTA. Plain sections, no animation library. | `npx shadcn@latest add https://tapasui.tahmid.space/r/template-mobile-app.json` | `…/r/template-mobile-app-motion.json` |
+| Template: SaaS landing page | A full SaaS landing page: split hero, logos, features, stats, testimonials, pricing, FAQ and CTA. Plain sections, no animation library. | `npx shadcn@latest add https://tapas.tahmid.space/r/template-saas.json` | `…/r/template-saas-motion.json` |
+| Template: Waitlist page | A pre-launch page: floating navbar, waitlist hero, social proof, feature rows and FAQ. Plain sections, no animation library. | `npx shadcn@latest add https://tapas.tahmid.space/r/template-waitlist.json` | `…/r/template-waitlist-motion.json` |
+| Template: AI product page | An AI product page: announcement bar, spotlight hero, steps, integrations, comparison and pricing. Plain sections, no animation library. | `npx shadcn@latest add https://tapas.tahmid.space/r/template-ai.json` | `…/r/template-ai-motion.json` |
+| Template: Pricing page | A pricing page: short hero, pricing table, plan comparison, FAQ and CTA. Plain sections, no animation library. | `npx shadcn@latest add https://tapas.tahmid.space/r/template-pricing.json` | `…/r/template-pricing-motion.json` |
+| Template: Changelog page | A changelog page: hero, dated release notes, recent blog posts and an email signup. Plain sections, no animation library. | `npx shadcn@latest add https://tapas.tahmid.space/r/template-changelog.json` | `…/r/template-changelog-motion.json` |
+| Template: Mobile app page | A mobile app landing page: floating navbar, split hero with a phone shot, feature rows, testimonials and CTA. Plain sections, no animation library. | `npx shadcn@latest add https://tapas.tahmid.space/r/template-mobile-app.json` | `…/r/template-mobile-app-motion.json` |
 
 A template installs into `components/templates/<name>/` along with every
 section it uses. Pass your copy through one `content` prop; anything you leave
@@ -341,7 +366,7 @@ export default function Page() {
 ## Usage
 
 Every section's props, examples and notes are on its docs page, for example
-[pricing table](https://tapasui.tahmid.space/docs/sections/pricing-table).
+[pricing table](https://tapas.tahmid.space/docs/sections/pricing-table).
 Two things worth knowing up front:
 
 - Each section takes a `className` merged onto its root with `tailwind-merge`,
@@ -352,12 +377,19 @@ Two things worth knowing up front:
 ## Deployment
 
 The demo is deployed on Vercel (project `tapas-ui`) through Vercel's
-GitHub integration: pushes to `main` update https://tapasui.tahmid.space
+GitHub integration: pushes to `main` update https://tapas.tahmid.space
 and each pull request gets a preview URL (it needs a Vercel login with access
 to the project). Vercel detects Next.js and runs
-`pnpm install` and `pnpm build`. The only environment variables are
-`RESEND_API_KEY` and `RESEND_SEGMENT_ID`, used by the demo sites' waitlist
-route; without them the route still answers, it just stores nothing.
+`pnpm install` and `pnpm build`. All environment variables are optional:
+
+- `RESEND_API_KEY` and `RESEND_SEGMENT_ID`, used by the demo sites' waitlist
+  route; without them the route still answers, it just stores nothing.
+- `NEXT_PUBLIC_SENTRY_DSN`: Sentry (`@sentry/react`, browser only) error
+  monitoring and 10% tracing for the docs site, production builds only
+  (`src/instrumentation-client.ts`). Unset, Sentry never starts. Sections and
+  templates in the registry never import it.
+- `NEXT_PUBLIC_CLARITY_PROJECT_ID`: Microsoft Clarity, production builds only,
+  loaded after the page finishes loading. Unset, no script loads.
 
 To run the production build anywhere else:
 

@@ -99,7 +99,7 @@ export default async function SectionPage({ params }: { params: Promise<Params> 
             "@type": "SoftwareSourceCode",
             name: `${section.title} (Tapas UI)`,
             description: section.description,
-            url: `https://tapasui.tahmid.space/docs/sections/${slug}`,
+            url: `https://tapas.tahmid.space/docs/sections/${slug}`,
             codeRepository: GITHUB_URL,
             programmingLanguage: "TypeScript",
             license: "https://opensource.org/licenses/MIT",

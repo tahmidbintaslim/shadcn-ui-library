@@ -1,6 +1,6 @@
 // Pure helpers for the tapasui CLI, kept apart from bin.mjs so they can be tested.
 
-export const REGISTRY = "https://tapasui.tahmid.space";
+export const REGISTRY = "https://tapas.tahmid.space";
 export const SHADCN_CLI = "shadcn@4.24.1";
 
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;

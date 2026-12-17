@@ -1,7 +1,7 @@
 {
   "$schema": "https://ui.shadcn.com/schema/registry.json",
   "name": "tapas-ui",
-  "homepage": "https://tapasui.tahmid.space",
+  "homepage": "https://tapas.tahmid.space",
   "items": [
     {
       "name": "interactive-card",
@@ -26,8 +26,8 @@
       "title": "Interactive card (motion)",
       "description": "Lifts on hover with a spring; still under reduced motion.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/interactive-card.json",
-        "https://tapasui.tahmid.space/r/motion-lift.json"
+        "https://tapas.tahmid.space/r/interactive-card.json",
+        "https://tapas.tahmid.space/r/motion-lift.json"
       ],
       "files": [
         {
@@ -62,8 +62,8 @@
       "title": "Pricing card (motion)",
       "description": "Lifts on hover with a spring; still under reduced motion.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/pricing-card.json",
-        "https://tapasui.tahmid.space/r/motion-lift.json"
+        "https://tapas.tahmid.space/r/pricing-card.json",
+        "https://tapas.tahmid.space/r/motion-lift.json"
       ],
       "files": [
         {
@@ -96,8 +96,8 @@
       "title": "Statistics card (motion)",
       "description": "Counts up to its number once in view and lifts on hover.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/statistics-card.json",
-        "https://tapasui.tahmid.space/r/motion-lift.json"
+        "https://tapas.tahmid.space/r/statistics-card.json",
+        "https://tapas.tahmid.space/r/motion-lift.json"
       ],
       "files": [
         {
@@ -130,8 +130,8 @@
       "title": "Testimonial card (motion)",
       "description": "Lifts on hover with a spring; still under reduced motion.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/testimonial-card.json",
-        "https://tapasui.tahmid.space/r/motion-lift.json"
+        "https://tapas.tahmid.space/r/testimonial-card.json",
+        "https://tapas.tahmid.space/r/motion-lift.json"
       ],
       "files": [
         {
@@ -166,8 +166,8 @@
       "title": "Feature card (motion)",
       "description": "Lifts on hover with a spring; still under reduced motion.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/feature-card.json",
-        "https://tapasui.tahmid.space/r/motion-lift.json"
+        "https://tapas.tahmid.space/r/feature-card.json",
+        "https://tapas.tahmid.space/r/motion-lift.json"
       ],
       "files": [
         {
@@ -202,8 +202,8 @@
       "title": "Blog card (motion)",
       "description": "Lifts on hover with a spring; still under reduced motion.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/blog-card.json",
-        "https://tapasui.tahmid.space/r/motion-lift.json"
+        "https://tapas.tahmid.space/r/blog-card.json",
+        "https://tapas.tahmid.space/r/motion-lift.json"
       ],
       "files": [
         {
@@ -254,7 +254,7 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/faq.json"
+        "https://tapas.tahmid.space/r/faq.json"
       ],
       "files": [
         {
@@ -288,7 +288,7 @@
       ],
       "registryDependencies": [
         "button",
-        "https://tapasui.tahmid.space/r/cta-banner.json"
+        "https://tapas.tahmid.space/r/cta-banner.json"
       ],
       "files": [
         {
@@ -319,7 +319,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/logo-cloud.json"
+        "https://tapas.tahmid.space/r/logo-cloud.json"
       ],
       "files": [
         {
@@ -368,7 +368,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/navbar.json"
+        "https://tapas.tahmid.space/r/navbar.json"
       ],
       "files": [
         {
@@ -402,7 +402,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/bento-grid.json"
+        "https://tapas.tahmid.space/r/bento-grid.json"
       ],
       "files": [
         {
@@ -422,7 +422,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -439,7 +439,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -459,7 +459,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-split.json"
+        "https://tapas.tahmid.space/r/hero-split.json"
       ],
       "files": [
         {
@@ -476,7 +476,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -504,7 +504,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-command.json"
+        "https://tapas.tahmid.space/r/hero-command.json"
       ],
       "files": [
         {
@@ -521,7 +521,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -541,7 +541,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-spotlight.json"
+        "https://tapas.tahmid.space/r/hero-spotlight.json"
       ],
       "files": [
         {
@@ -558,7 +558,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -577,7 +577,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/hero-shader.json"
+        "https://tapas.tahmid.space/r/hero-shader.json"
       ],
       "files": [
         {
@@ -607,7 +607,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/spotlight-cards.json"
+        "https://tapas.tahmid.space/r/spotlight-cards.json"
       ],
       "files": [
         {
@@ -642,7 +642,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/beam-border.json"
+        "https://tapas.tahmid.space/r/beam-border.json"
       ],
       "files": [
         {
@@ -672,7 +672,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/text-reveal.json"
+        "https://tapas.tahmid.space/r/text-reveal.json"
       ],
       "files": [
         {
@@ -689,7 +689,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -708,7 +708,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/dot-field.json"
+        "https://tapas.tahmid.space/r/dot-field.json"
       ],
       "files": [
         {
@@ -742,7 +742,7 @@
       ],
       "registryDependencies": [
         "button",
-        "https://tapasui.tahmid.space/r/magnetic-cta.json"
+        "https://tapas.tahmid.space/r/magnetic-cta.json"
       ],
       "files": [
         {
@@ -759,7 +759,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -779,7 +779,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-showcase.json"
+        "https://tapas.tahmid.space/r/hero-showcase.json"
       ],
       "files": [
         {
@@ -796,7 +796,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -816,7 +816,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-waitlist.json"
+        "https://tapas.tahmid.space/r/hero-waitlist.json"
       ],
       "files": [
         {
@@ -833,7 +833,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -854,7 +854,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-marquee.json"
+        "https://tapas.tahmid.space/r/hero-marquee.json"
       ],
       "files": [
         {
@@ -871,7 +871,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -895,7 +895,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-video.json"
+        "https://tapas.tahmid.space/r/hero-video.json"
       ],
       "files": [
         {
@@ -912,7 +912,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -936,7 +936,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-theme-cycle.json"
+        "https://tapas.tahmid.space/r/hero-theme-cycle.json"
       ],
       "files": [
         {
@@ -953,7 +953,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero.json"
+        "https://tapas.tahmid.space/r/hero.json"
       ],
       "files": [
         {
@@ -973,7 +973,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/hero-plates.json"
+        "https://tapas.tahmid.space/r/hero-plates.json"
       ],
       "files": [
         {
@@ -1013,7 +1013,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/pricing-table.json"
+        "https://tapas.tahmid.space/r/pricing-table.json"
       ],
       "files": [
         {
@@ -1046,7 +1046,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/comparison-table.json"
+        "https://tapas.tahmid.space/r/comparison-table.json"
       ],
       "files": [
         {
@@ -1080,7 +1080,7 @@
       ],
       "registryDependencies": [
         "button",
-        "https://tapasui.tahmid.space/r/cta-split.json"
+        "https://tapas.tahmid.space/r/cta-split.json"
       ],
       "files": [
         {
@@ -1114,7 +1114,7 @@
       ],
       "registryDependencies": [
         "button",
-        "https://tapasui.tahmid.space/r/newsletter.json"
+        "https://tapas.tahmid.space/r/newsletter.json"
       ],
       "files": [
         {
@@ -1148,7 +1148,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/testimonials-wall.json"
+        "https://tapas.tahmid.space/r/testimonials-wall.json"
       ],
       "files": [
         {
@@ -1178,7 +1178,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/testimonial-highlight.json"
+        "https://tapas.tahmid.space/r/testimonial-highlight.json"
       ],
       "files": [
         {
@@ -1208,7 +1208,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/stats-band.json"
+        "https://tapas.tahmid.space/r/stats-band.json"
       ],
       "files": [
         {
@@ -1242,7 +1242,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/social-proof.json"
+        "https://tapas.tahmid.space/r/social-proof.json"
       ],
       "files": [
         {
@@ -1272,7 +1272,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/feature-rows.json"
+        "https://tapas.tahmid.space/r/feature-rows.json"
       ],
       "files": [
         {
@@ -1302,7 +1302,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/sticky-showcase.json"
+        "https://tapas.tahmid.space/r/sticky-showcase.json"
       ],
       "files": [
         {
@@ -1333,7 +1333,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/terminal-demo.json"
+        "https://tapas.tahmid.space/r/terminal-demo.json"
       ],
       "files": [
         {
@@ -1363,7 +1363,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/device-frame.json"
+        "https://tapas.tahmid.space/r/device-frame.json"
       ],
       "files": [
         {
@@ -1394,7 +1394,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/compare-slider.json"
+        "https://tapas.tahmid.space/r/compare-slider.json"
       ],
       "files": [
         {
@@ -1425,7 +1425,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/flow-beams.json"
+        "https://tapas.tahmid.space/r/flow-beams.json"
       ],
       "files": [
         {
@@ -1455,7 +1455,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/steps.json"
+        "https://tapas.tahmid.space/r/steps.json"
       ],
       "files": [
         {
@@ -1485,7 +1485,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/integrations-grid.json"
+        "https://tapas.tahmid.space/r/integrations-grid.json"
       ],
       "files": [
         {
@@ -1519,7 +1519,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/feature-grid.json"
+        "https://tapas.tahmid.space/r/feature-grid.json"
       ],
       "files": [
         {
@@ -1549,7 +1549,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/team.json"
+        "https://tapas.tahmid.space/r/team.json"
       ],
       "files": [
         {
@@ -1579,7 +1579,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/number-ticker.json"
+        "https://tapas.tahmid.space/r/number-ticker.json"
       ],
       "files": [
         {
@@ -1610,7 +1610,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/logo-velocity.json"
+        "https://tapas.tahmid.space/r/logo-velocity.json"
       ],
       "files": [
         {
@@ -1644,7 +1644,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/testimonial-stack.json"
+        "https://tapas.tahmid.space/r/testimonial-stack.json"
       ],
       "files": [
         {
@@ -1683,7 +1683,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/price-morph.json"
+        "https://tapas.tahmid.space/r/price-morph.json"
       ],
       "files": [
         {
@@ -1721,7 +1721,7 @@
       ],
       "registryDependencies": [
         "badge",
-        "https://tapasui.tahmid.space/r/launch-countdown.json"
+        "https://tapas.tahmid.space/r/launch-countdown.json"
       ],
       "files": [
         {
@@ -1755,7 +1755,7 @@
       ],
       "registryDependencies": [
         "badge",
-        "https://tapasui.tahmid.space/r/changelog.json"
+        "https://tapas.tahmid.space/r/changelog.json"
       ],
       "files": [
         {
@@ -1777,7 +1777,7 @@
       ],
       "registryDependencies": [
         "button",
-        "https://tapasui.tahmid.space/r/blog-card.json"
+        "https://tapas.tahmid.space/r/blog-card.json"
       ]
     },
     {
@@ -1790,8 +1790,8 @@
       ],
       "registryDependencies": [
         "button",
-        "https://tapasui.tahmid.space/r/blog-card.json",
-        "https://tapasui.tahmid.space/r/blog-grid.json"
+        "https://tapas.tahmid.space/r/blog-card.json",
+        "https://tapas.tahmid.space/r/blog-grid.json"
       ],
       "files": [
         {
@@ -1825,7 +1825,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/faq-two-column.json"
+        "https://tapas.tahmid.space/r/faq-two-column.json"
       ],
       "files": [
         {
@@ -1874,7 +1874,7 @@
       ],
       "registryDependencies": [
         "button",
-        "https://tapasui.tahmid.space/r/not-found.json"
+        "https://tapas.tahmid.space/r/not-found.json"
       ],
       "files": [
         {
@@ -1910,7 +1910,7 @@
       "registryDependencies": [
         "badge",
         "button",
-        "https://tapasui.tahmid.space/r/coming-soon.json"
+        "https://tapas.tahmid.space/r/coming-soon.json"
       ],
       "files": [
         {
@@ -1948,7 +1948,7 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/announcement-bar.json"
+        "https://tapas.tahmid.space/r/announcement-bar.json"
       ],
       "files": [
         {
@@ -1986,7 +1986,7 @@
       ],
       "registryDependencies": [
         "button",
-        "https://tapasui.tahmid.space/r/navbar-floating.json"
+        "https://tapas.tahmid.space/r/navbar-floating.json"
       ],
       "files": [
         {
@@ -2013,16 +2013,16 @@
       "title": "Template: SaaS landing page",
       "description": "A full SaaS landing page: split hero, logos, features, stats, testimonials, pricing, FAQ and CTA. Plain sections, no animation library.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/cta-banner.json",
-        "https://tapasui.tahmid.space/r/faq.json",
-        "https://tapasui.tahmid.space/r/feature-grid.json",
-        "https://tapasui.tahmid.space/r/footer.json",
-        "https://tapasui.tahmid.space/r/hero-split.json",
-        "https://tapasui.tahmid.space/r/logo-cloud.json",
-        "https://tapasui.tahmid.space/r/navbar.json",
-        "https://tapasui.tahmid.space/r/pricing-table.json",
-        "https://tapasui.tahmid.space/r/stats-band.json",
-        "https://tapasui.tahmid.space/r/testimonials-wall.json"
+        "https://tapas.tahmid.space/r/cta-banner.json",
+        "https://tapas.tahmid.space/r/faq.json",
+        "https://tapas.tahmid.space/r/feature-grid.json",
+        "https://tapas.tahmid.space/r/footer.json",
+        "https://tapas.tahmid.space/r/hero-split.json",
+        "https://tapas.tahmid.space/r/logo-cloud.json",
+        "https://tapas.tahmid.space/r/navbar.json",
+        "https://tapas.tahmid.space/r/pricing-table.json",
+        "https://tapas.tahmid.space/r/stats-band.json",
+        "https://tapas.tahmid.space/r/testimonials-wall.json"
       ],
       "files": [
         {
@@ -2059,15 +2059,15 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/template-saas.json",
-        "https://tapasui.tahmid.space/r/cta-banner-motion.json",
-        "https://tapasui.tahmid.space/r/faq-motion.json",
-        "https://tapasui.tahmid.space/r/spotlight-cards-motion.json",
-        "https://tapasui.tahmid.space/r/hero-split-motion.json",
-        "https://tapasui.tahmid.space/r/logo-velocity-motion.json",
-        "https://tapasui.tahmid.space/r/pricing-table-motion.json",
-        "https://tapasui.tahmid.space/r/number-ticker-motion.json",
-        "https://tapasui.tahmid.space/r/testimonials-wall-motion.json"
+        "https://tapas.tahmid.space/r/template-saas.json",
+        "https://tapas.tahmid.space/r/cta-banner-motion.json",
+        "https://tapas.tahmid.space/r/faq-motion.json",
+        "https://tapas.tahmid.space/r/spotlight-cards-motion.json",
+        "https://tapas.tahmid.space/r/hero-split-motion.json",
+        "https://tapas.tahmid.space/r/logo-velocity-motion.json",
+        "https://tapas.tahmid.space/r/pricing-table-motion.json",
+        "https://tapas.tahmid.space/r/number-ticker-motion.json",
+        "https://tapas.tahmid.space/r/testimonials-wall-motion.json"
       ],
       "files": [
         {
@@ -2082,12 +2082,12 @@
       "title": "Template: Waitlist page",
       "description": "A pre-launch page: floating navbar, waitlist hero, social proof, feature rows and FAQ. Plain sections, no animation library.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/faq-two-column.json",
-        "https://tapasui.tahmid.space/r/feature-rows.json",
-        "https://tapasui.tahmid.space/r/footer-simple.json",
-        "https://tapasui.tahmid.space/r/hero-waitlist.json",
-        "https://tapasui.tahmid.space/r/navbar-floating.json",
-        "https://tapasui.tahmid.space/r/social-proof.json"
+        "https://tapas.tahmid.space/r/faq-two-column.json",
+        "https://tapas.tahmid.space/r/feature-rows.json",
+        "https://tapas.tahmid.space/r/footer-simple.json",
+        "https://tapas.tahmid.space/r/hero-waitlist.json",
+        "https://tapas.tahmid.space/r/navbar-floating.json",
+        "https://tapas.tahmid.space/r/social-proof.json"
       ],
       "files": [
         {
@@ -2121,12 +2121,12 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/template-waitlist.json",
-        "https://tapasui.tahmid.space/r/feature-rows-motion.json",
-        "https://tapasui.tahmid.space/r/hero-waitlist-motion.json",
-        "https://tapasui.tahmid.space/r/navbar-floating-motion.json",
-        "https://tapasui.tahmid.space/r/social-proof-motion.json",
-        "https://tapasui.tahmid.space/r/launch-countdown-motion.json"
+        "https://tapas.tahmid.space/r/template-waitlist.json",
+        "https://tapas.tahmid.space/r/feature-rows-motion.json",
+        "https://tapas.tahmid.space/r/hero-waitlist-motion.json",
+        "https://tapas.tahmid.space/r/navbar-floating-motion.json",
+        "https://tapas.tahmid.space/r/social-proof-motion.json",
+        "https://tapas.tahmid.space/r/launch-countdown-motion.json"
       ],
       "files": [
         {
@@ -2141,16 +2141,16 @@
       "title": "Template: AI product page",
       "description": "An AI product page: announcement bar, spotlight hero, steps, integrations, comparison and pricing. Plain sections, no animation library.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/announcement-bar.json",
-        "https://tapasui.tahmid.space/r/comparison-table.json",
-        "https://tapasui.tahmid.space/r/cta-split.json",
-        "https://tapasui.tahmid.space/r/feature-grid.json",
-        "https://tapasui.tahmid.space/r/footer.json",
-        "https://tapasui.tahmid.space/r/hero-spotlight.json",
-        "https://tapasui.tahmid.space/r/integrations-grid.json",
-        "https://tapasui.tahmid.space/r/navbar.json",
-        "https://tapasui.tahmid.space/r/pricing-table.json",
-        "https://tapasui.tahmid.space/r/steps.json"
+        "https://tapas.tahmid.space/r/announcement-bar.json",
+        "https://tapas.tahmid.space/r/comparison-table.json",
+        "https://tapas.tahmid.space/r/cta-split.json",
+        "https://tapas.tahmid.space/r/feature-grid.json",
+        "https://tapas.tahmid.space/r/footer.json",
+        "https://tapas.tahmid.space/r/hero-spotlight.json",
+        "https://tapas.tahmid.space/r/integrations-grid.json",
+        "https://tapas.tahmid.space/r/navbar.json",
+        "https://tapas.tahmid.space/r/pricing-table.json",
+        "https://tapas.tahmid.space/r/steps.json"
       ],
       "files": [
         {
@@ -2187,13 +2187,13 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/template-ai.json",
-        "https://tapasui.tahmid.space/r/cta-split-motion.json",
-        "https://tapasui.tahmid.space/r/feature-grid-motion.json",
-        "https://tapasui.tahmid.space/r/hero-spotlight-motion.json",
-        "https://tapasui.tahmid.space/r/integrations-grid-motion.json",
-        "https://tapasui.tahmid.space/r/pricing-table-motion.json",
-        "https://tapasui.tahmid.space/r/flow-beams-motion.json"
+        "https://tapas.tahmid.space/r/template-ai.json",
+        "https://tapas.tahmid.space/r/cta-split-motion.json",
+        "https://tapas.tahmid.space/r/feature-grid-motion.json",
+        "https://tapas.tahmid.space/r/hero-spotlight-motion.json",
+        "https://tapas.tahmid.space/r/integrations-grid-motion.json",
+        "https://tapas.tahmid.space/r/pricing-table-motion.json",
+        "https://tapas.tahmid.space/r/flow-beams-motion.json"
       ],
       "files": [
         {
@@ -2208,13 +2208,13 @@
       "title": "Template: Pricing page",
       "description": "A pricing page: short hero, pricing table, plan comparison, FAQ and CTA. Plain sections, no animation library.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/comparison-table.json",
-        "https://tapasui.tahmid.space/r/cta-banner.json",
-        "https://tapasui.tahmid.space/r/faq.json",
-        "https://tapasui.tahmid.space/r/footer.json",
-        "https://tapasui.tahmid.space/r/hero.json",
-        "https://tapasui.tahmid.space/r/navbar.json",
-        "https://tapasui.tahmid.space/r/pricing-table.json"
+        "https://tapas.tahmid.space/r/comparison-table.json",
+        "https://tapas.tahmid.space/r/cta-banner.json",
+        "https://tapas.tahmid.space/r/faq.json",
+        "https://tapas.tahmid.space/r/footer.json",
+        "https://tapas.tahmid.space/r/hero.json",
+        "https://tapas.tahmid.space/r/navbar.json",
+        "https://tapas.tahmid.space/r/pricing-table.json"
       ],
       "files": [
         {
@@ -2248,12 +2248,12 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/template-pricing.json",
-        "https://tapasui.tahmid.space/r/cta-banner-motion.json",
-        "https://tapasui.tahmid.space/r/faq-motion.json",
-        "https://tapasui.tahmid.space/r/hero-motion.json",
-        "https://tapasui.tahmid.space/r/price-morph-motion.json",
-        "https://tapasui.tahmid.space/r/comparison-table-motion.json"
+        "https://tapas.tahmid.space/r/template-pricing.json",
+        "https://tapas.tahmid.space/r/cta-banner-motion.json",
+        "https://tapas.tahmid.space/r/faq-motion.json",
+        "https://tapas.tahmid.space/r/hero-motion.json",
+        "https://tapas.tahmid.space/r/price-morph-motion.json",
+        "https://tapas.tahmid.space/r/comparison-table-motion.json"
       ],
       "files": [
         {
@@ -2268,12 +2268,12 @@
       "title": "Template: Changelog page",
       "description": "A changelog page: hero, dated release notes, recent blog posts and an email signup. Plain sections, no animation library.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/blog-grid.json",
-        "https://tapasui.tahmid.space/r/changelog.json",
-        "https://tapasui.tahmid.space/r/footer.json",
-        "https://tapasui.tahmid.space/r/hero.json",
-        "https://tapasui.tahmid.space/r/navbar.json",
-        "https://tapasui.tahmid.space/r/newsletter.json"
+        "https://tapas.tahmid.space/r/blog-grid.json",
+        "https://tapas.tahmid.space/r/changelog.json",
+        "https://tapas.tahmid.space/r/footer.json",
+        "https://tapas.tahmid.space/r/hero.json",
+        "https://tapas.tahmid.space/r/navbar.json",
+        "https://tapas.tahmid.space/r/newsletter.json"
       ],
       "files": [
         {
@@ -2307,11 +2307,11 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/template-changelog.json",
-        "https://tapasui.tahmid.space/r/blog-grid-motion.json",
-        "https://tapasui.tahmid.space/r/hero-motion.json",
-        "https://tapasui.tahmid.space/r/newsletter-motion.json",
-        "https://tapasui.tahmid.space/r/changelog-motion.json"
+        "https://tapas.tahmid.space/r/template-changelog.json",
+        "https://tapas.tahmid.space/r/blog-grid-motion.json",
+        "https://tapas.tahmid.space/r/hero-motion.json",
+        "https://tapas.tahmid.space/r/newsletter-motion.json",
+        "https://tapas.tahmid.space/r/changelog-motion.json"
       ],
       "files": [
         {
@@ -2326,12 +2326,12 @@
       "title": "Template: Mobile app page",
       "description": "A mobile app landing page: floating navbar, split hero with a phone shot, feature rows, testimonials and CTA. Plain sections, no animation library.",
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/cta-split.json",
-        "https://tapasui.tahmid.space/r/feature-rows.json",
-        "https://tapasui.tahmid.space/r/footer.json",
-        "https://tapasui.tahmid.space/r/hero-split.json",
-        "https://tapasui.tahmid.space/r/navbar-floating.json",
-        "https://tapasui.tahmid.space/r/testimonials-wall.json"
+        "https://tapas.tahmid.space/r/cta-split.json",
+        "https://tapas.tahmid.space/r/feature-rows.json",
+        "https://tapas.tahmid.space/r/footer.json",
+        "https://tapas.tahmid.space/r/hero-split.json",
+        "https://tapas.tahmid.space/r/navbar-floating.json",
+        "https://tapas.tahmid.space/r/testimonials-wall.json"
       ],
       "files": [
         {
@@ -2365,13 +2365,13 @@
         "motion"
       ],
       "registryDependencies": [
-        "https://tapasui.tahmid.space/r/template-mobile-app.json",
-        "https://tapasui.tahmid.space/r/cta-split-motion.json",
-        "https://tapasui.tahmid.space/r/feature-rows-motion.json",
-        "https://tapasui.tahmid.space/r/hero-split-motion.json",
-        "https://tapasui.tahmid.space/r/navbar-floating-motion.json",
-        "https://tapasui.tahmid.space/r/testimonial-stack-motion.json",
-        "https://tapasui.tahmid.space/r/device-frame-motion.json"
+        "https://tapas.tahmid.space/r/template-mobile-app.json",
+        "https://tapas.tahmid.space/r/cta-split-motion.json",
+        "https://tapas.tahmid.space/r/feature-rows-motion.json",
+        "https://tapas.tahmid.space/r/hero-split-motion.json",
+        "https://tapas.tahmid.space/r/navbar-floating-motion.json",
+        "https://tapas.tahmid.space/r/testimonial-stack-motion.json",
+        "https://tapas.tahmid.space/r/device-frame-motion.json"
       ],
       "files": [
         {
