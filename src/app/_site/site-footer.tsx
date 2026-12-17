@@ -30,6 +30,7 @@ const COLUMNS = [
       { label: "FAQ", href: "/docs/faq" },
       { label: "Support", href: "/docs/support" },
       { label: "Changelog", href: "/docs/changelog" },
+      { label: "Privacy", href: "/docs/privacy" },
     ],
   },
   {
