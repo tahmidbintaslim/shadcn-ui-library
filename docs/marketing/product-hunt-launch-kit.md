@@ -9,7 +9,7 @@ Nothing here has been posted or sent. Every post below is a draft for you to edi
 
 ## Fix before launch
 
-- **Website stats:** the numbers block on tapasui.tahmid.space reads "6060" and "66" when fetched, which looks like 60 and 6 shown twice. Checked Dec 14 in the code: each number is written once for screen readers and once as the animated digits, so the page looks right and nothing needs fixing.
+- **Website stats:** the numbers block on tapas.tahmid.space reads "6060" and "66" when fetched, which looks like 60 and 6 shown twice. Checked Dec 14 in the code: each number is written once for screen readers and once as the animated digits, so the page looks right and nothing needs fixing.
 - **X handle:** the Product Hunt listing has no X handle. Add one if you have an account.
 - **Video (optional):** a 30 second recording of building a waitlist page from three sections would show the product best.
 
@@ -124,7 +124,7 @@ npx @tapas-ui/cli add hero-waitlist (or the shadcn CLI command shown on each sec
 
 ### Links
 
-- Website: tapasui.tahmid.space
+- Website: tapas.tahmid.space (tapasui.tahmid.space redirects here)
 - GitHub: github.com/tahmidbintaslim/tapas-ui
 - npm: npmjs.com/package/@tapas-ui/cli
 - Product Hunt: add the page link once it's live
