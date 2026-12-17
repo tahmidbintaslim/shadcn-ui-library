@@ -43,6 +43,7 @@ const HELP: DocGroup = {
     { label: "Support", href: "/docs/support", description: "Where to report bugs and security issues." },
     { label: "Contributing", href: "/docs/contributing", description: "Set up the repo and open a pull request." },
     { label: "Changelog", href: "/docs/changelog", description: "What shipped, by date." },
+    { label: "Privacy", href: "/docs/privacy", description: "What the website collects, and why." },
   ],
 };
 
