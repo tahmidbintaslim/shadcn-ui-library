@@ -425,6 +425,10 @@ pnpm start
 └── vitest.config.mts        # Test setup
 ```
 
+## Handover
+
+See [docs/handover.md](docs/handover.md) for accounts, CI, secrets, the Figma design system and open items.
+
 ## Roadmap
 
 - Test the sections with VoiceOver and NVDA, and on real iOS devices.
