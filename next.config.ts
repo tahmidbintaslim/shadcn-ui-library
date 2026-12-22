@@ -8,7 +8,8 @@ const nextConfig: NextConfig = {
       // (./sb-manager/...), so /storybook must become a URL inside that folder:
       // Next strips trailing slashes, and a rewrite would resolve them at the root.
       { source: "/storybook", destination: "/storybook/index.html", permanent: false },
-      { source: "/blocks", destination: "/docs/sections", permanent: true },
+      { source: "/privacy", destination: "/docs/privacy", permanent: true },
+      { source: "/blocks",destination: "/docs/sections", permanent: true },
       { source: "/components", destination: "/docs/sections", permanent: true },
       { source: "/components/:slug", destination: "/docs/sections/:slug", permanent: true },
     ];
