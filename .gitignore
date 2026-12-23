@@ -51,3 +51,6 @@ storybook-static
 
 # Local agent workspace (plans ledger, logs)
 /.superpowers/
+
+# written by `next dev` (agentRules); project agent notes live in CLAUDE.md
+/AGENTS.md

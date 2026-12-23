@@ -27,7 +27,8 @@ templates and 3 fictional demo sites. Read `PRODUCT.md` (audience, what not to c
   dark under `.dark`), radius `--radius: 0.625rem`, fonts Geist and Geist Mono.
 - Figma mirrors it on the **Design system** page: variable collection `Tapas / tokens` (37 colors
   with Light and Dark modes, `radius/sm|md|lg|xl`, each with its CSS `var()` as code syntax) and text
-  styles `Tapas/Display` … `Tapas/Code`. The pages **Tapas UI — Landing** and **Docs layouts** hold the
+  styles `Tapas/Display` … `Tapas/Code`. **Site screens — Dec 2026** holds full-page captures of `main`
+  (home desktop and mobile, docs, templates, Ledgerline demo). The pages **Tapas UI — Landing** and **Docs layouts** hold the
   site screens; Storybook stories link to them through `parameters.design`.
 - Sections use shadcn tokens only. `brand`, `saffron`, `paprika` and `olive` are site-only.
 - When a token changes in `globals.css`, update the Figma variable by hand (no sync is set up).
