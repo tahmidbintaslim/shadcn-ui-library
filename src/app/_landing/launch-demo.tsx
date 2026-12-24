@@ -7,6 +7,12 @@ import React from "react";
 // Same shape check as the real waitlist route (src/app/examples/_lib/waitlist.ts).
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
+// The server render and the first hydration render must be inert. Once React
+// has attached the local handler, the client snapshot enables the controls.
+const subscribe = () => () => {};
+const clientReady = () => true;
+const serverReady = () => false;
+
 const STEPS = ["Email checked", "Spam trap passed", "Ready to store in your email list"];
 
 /**
@@ -15,34 +21,40 @@ const STEPS = ["Email checked", "Spam trap passed", "Ready to store in your emai
  */
 export function LaunchDemo({ checkoutHref }: { checkoutHref: string }) {
   const id = React.useId();
+  const ready = React.useSyncExternalStore(subscribe, clientReady, serverReady);
+  const emailInput = React.useRef<HTMLInputElement>(null);
   const [result, setResult] = React.useState<"ok" | "invalid" | null>(null);
 
   const submit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    const email = String(new FormData(e.currentTarget).get("email") ?? "").trim();
+    if (!ready) return;
+    const email = (emailInput.current?.value ?? "").trim();
     setResult(EMAIL.test(email) ? "ok" : "invalid");
   };
 
   return (
     <div className="mx-auto mt-10 max-w-xl rounded-2xl border bg-card/80 p-5 text-left shadow-[0_30px_100px_-40px_color-mix(in_oklch,var(--saffron)_50%,transparent)] backdrop-blur sm:p-6">
       <p className="text-sm font-medium text-muted-foreground">Try the waitlist section</p>
-      {/* noValidate: the demo shows the section's own error message, not the browser's. */}
+      {/* No name on the demo input: even a native submission cannot serialize its value.
+          noValidate lets the local handler show the section's own error message. */}
       <form onSubmit={submit} noValidate className="mt-3 flex flex-col gap-2 sm:flex-row">
         <label htmlFor={id} className="sr-only">
           Email address
         </label>
         <input
           id={id}
-          name="email"
+          ref={emailInput}
           type="email"
-          autoComplete="email"
-          placeholder="you@example.com"
+          autoComplete="off"
+          placeholder="demo@example.invalid"
+          disabled={!ready}
           className="h-11 min-w-0 rounded-md border bg-background px-3 text-base outline-none focus-visible:border-brand focus-visible:ring-[3px] focus-visible:ring-brand/30 sm:flex-1 sm:text-sm"
         />
-        <Button type="submit" className="h-11 bg-brand text-brand-foreground hover:bg-brand/90">
+        <Button type="submit" disabled={!ready} className="h-11 bg-brand text-brand-foreground hover:bg-brand/90">
           Join the waitlist
         </Button>
       </form>
+      <noscript><p className="mt-2 text-sm text-muted-foreground">Enable JavaScript to try this browser-only demo.</p></noscript>
       <div role="status" className="mt-3 min-h-[5.5rem] text-sm">
         {result === "invalid" && <p className="text-paprika">That email doesn&apos;t look right. Please check it and try again.</p>}
         {result === "ok" && (
@@ -59,7 +71,7 @@ export function LaunchDemo({ checkoutHref }: { checkoutHref: string }) {
           </>
         )}
         {result === null && (
-          <p className="text-muted-foreground">Submit an email to see what the section does for you. Nothing is stored here.</p>
+          <p className="text-muted-foreground">Try a fictional sample address to see what the section does. Nothing is stored here.</p>
         )}
       </div>
       <a
