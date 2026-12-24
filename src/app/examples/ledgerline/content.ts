@@ -45,7 +45,7 @@ export const content = {
   },
   pricing: {
     title: "Simple pricing",
-    description: "Sample prices. Checkout runs in Stripe test mode, so nothing is charged.",
+    description: "Sample prices. This is a demo, so nothing is charged.",
     yearlyNote: "2 months free",
     plans: [
       {
@@ -63,12 +63,8 @@ export const content = {
         yearly: 120,
         popular: true,
         features: ["Unlimited clients", "Card and bank payments", "Custom reminder schedule"],
-        // A Stripe Payment Link: hosted checkout, no server code. Test mode.
-        cta: {
-          label: "Start Pro (test checkout)",
-          href: "https://buy.stripe.com/test_dRmeVc2Kp1gX4vkf2h1ck00",
-          yearlyHref: "https://buy.stripe.com/test_dRmbJ0fxb5xd5zo07n1ck01",
-        },
+        // shortcut: demo buttons join the waitlist, swap in your own checkout link in a real product
+        cta: { label: "Join the waitlist", href: "/examples/ledgerline#join" },
       },
     ],
   },
@@ -88,7 +84,7 @@ export const content = {
     items: [
       { question: "Is Ledgerline real?", answer: "No. It's a sample product that shows Tapas UI sections working together." },
       { question: "Does the waitlist work?", answer: "Yes. The form posts to a route that adds the email to a Resend segment once keys are set." },
-      { question: "Does checkout work?", answer: "Yes, in Stripe test mode. Use card 4242 4242 4242 4242 and any future date." },
+      { question: "Does checkout work?", answer: "Not in this demo. The pricing buttons join the waitlist. In your own product, point them at your checkout link." },
     ],
   },
   cta: {

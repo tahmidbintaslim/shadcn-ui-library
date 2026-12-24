@@ -95,7 +95,7 @@ function showcaseSteps() {
     },
     {
       title: "Ship it",
-      description: "Sign-ups land in your list, checkout goes to Stripe, and the page works on every screen.",
+      description: "Sign-ups land in your list, and the page works on every screen.",
       media: (
         <DeviceFrameMotion device="phone">
           <div className="theme-demo light flex min-h-full items-center bg-background p-4 text-foreground">

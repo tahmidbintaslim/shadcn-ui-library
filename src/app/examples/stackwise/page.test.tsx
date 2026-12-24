@@ -14,10 +14,10 @@ it("renders one h1, the waitlist form posting to its own route, and the status l
   expect(screen.getByText(/Demo mode/)).toBeTruthy();
 });
 
-it("pricing has one h1, test checkout links and a free tier that links to the waitlist", () => {
+it("pricing has one h1, no Stripe links, and every plan links to the waitlist", () => {
   render(<StackwisePricing />);
   expect(screen.getAllByRole("heading", { level: 1 })).toHaveLength(1);
   const hrefs = [...document.querySelectorAll("a")].map((a) => a.getAttribute("href"));
   expect(hrefs).toContain("/examples/stackwise#join");
-  expect(hrefs.some((h) => h?.startsWith("https://buy.stripe.com/test_"))).toBe(true);
+  expect(hrefs.some((h) => h?.includes("stripe.com"))).toBe(false);
 });

@@ -56,7 +56,7 @@ export const content = {
   },
   pricing: {
     title: "Pricing",
-    description: "Sample prices. Checkout runs in Stripe test mode, so nothing is charged.",
+    description: "Sample prices. This is a demo, so nothing is charged.",
     yearlyNote: "2 months free",
     plans: [
       {
@@ -74,12 +74,8 @@ export const content = {
         yearly: 190,
         popular: true,
         features: ["Unlimited repositories", "Major upgrades with code fixes", "Runs your tests first"],
-        // Stripe Payment Links (shared with the Patchnote demo): hosted checkout, no server code. Test mode.
-        cta: {
-          label: "Start Team (test checkout)",
-          href: "https://buy.stripe.com/test_28EbJ0ckZ5xd3rgg6l1ck02",
-          yearlyHref: "https://buy.stripe.com/test_00weVcbgV3p55zo6vL1ck03",
-        },
+        // shortcut: demo buttons join the waitlist, swap in your own checkout link in a real product
+        cta: { label: "Join the waitlist", href: "/examples/stackwise#join" },
       },
     ],
   },
@@ -101,7 +97,7 @@ export const content = {
       { question: "Is Stackwise real?", answer: "No. It's a sample product that shows Tapas UI sections working together." },
       { question: "Are the numbers and quotes real?", answer: "No. They're labelled samples; nobody has used Stackwise." },
       { question: "Does the waitlist work?", answer: "Yes. The form posts to a route that adds the email to a Resend segment once keys are set." },
-      { question: "Does checkout work?", answer: "Yes, in Stripe test mode. Use card 4242 4242 4242 4242 and any future date." },
+      { question: "Does checkout work?", answer: "Not in this demo. The pricing buttons join the waitlist. In your own product, point them at your checkout link." },
     ],
   },
   cta: {
