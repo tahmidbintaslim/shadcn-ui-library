@@ -40,7 +40,7 @@ export const content = {
   },
   pricing: {
     title: "Pricing",
-    description: "Sample prices. Checkout runs in Stripe test mode, so nothing is charged.",
+    description: "Sample prices. This is a demo, so nothing is charged.",
     yearlyNote: "2 months free",
     plans: [
       {
@@ -58,12 +58,8 @@ export const content = {
         yearly: 190,
         popular: true,
         features: ["Unlimited repositories", "Unlimited drafts", "Tone matching"],
-        // Stripe Payment Links: hosted checkout, no server code. Test mode.
-        cta: {
-          label: "Start Team (test checkout)",
-          href: "https://buy.stripe.com/test_28EbJ0ckZ5xd3rgg6l1ck02",
-          yearlyHref: "https://buy.stripe.com/test_00weVcbgV3p55zo6vL1ck03",
-        },
+        // shortcut: demo buttons join the waitlist, swap in your own checkout link in a real product
+        cta: { label: "Join the beta", href: "/examples/patchnote#join" },
       },
     ],
   },
@@ -72,7 +68,7 @@ export const content = {
     items: [
       { question: "Is Patchnote real?", answer: "No. It's a sample product that shows Tapas UI motion sections working together." },
       { question: "Does the beta form work?", answer: "Yes. It posts to a route that adds the email to a Resend segment once keys are set." },
-      { question: "Does checkout work?", answer: "Yes, in Stripe test mode. Use card 4242 4242 4242 4242 and any future date." },
+      { question: "Does checkout work?", answer: "Not in this demo. The pricing buttons join the waitlist. In your own product, point them at your checkout link." },
       { question: "Can I run the command?", answer: "No. Patchnote isn't published; the command is sample text." },
     ],
   },
