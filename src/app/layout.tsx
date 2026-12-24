@@ -39,6 +39,7 @@ export const metadata: Metadata = {
     description:
       "Free waitlist, pricing and checkout sections for Next.js and shadcn/ui, wired up and ready to ship. Install each with one command.",
     type: "website",
+    url: "/",
     locale: "en_US",
   },
   twitter: {
