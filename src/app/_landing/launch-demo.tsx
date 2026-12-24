@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { Check, CreditCard } from "lucide-react";
+import { Check } from "lucide-react";
 import React from "react";
 
 // Same shape check as the real waitlist route (src/app/examples/_lib/waitlist.ts).
@@ -17,9 +17,9 @@ const STEPS = ["Email checked", "Spam trap passed", "Ready to store in your emai
 
 /**
  * The hero's "try it" panel: a waitlist form that walks through what the real
- * route does, and a link to a Stripe test checkout. Demo only: it sends nothing.
+ * route does. Demo only: it sends nothing.
  */
-export function LaunchDemo({ checkoutHref }: { checkoutHref: string }) {
+export function LaunchDemo() {
   const id = React.useId();
   const ready = React.useSyncExternalStore(subscribe, clientReady, serverReady);
   const emailInput = React.useRef<HTMLInputElement>(null);
@@ -74,13 +74,6 @@ export function LaunchDemo({ checkoutHref }: { checkoutHref: string }) {
           <p className="text-muted-foreground">Try a fictional sample address to see what the section does. Nothing is stored here.</p>
         )}
       </div>
-      <a
-        href={checkoutHref}
-        className="mt-1 inline-flex min-h-11 items-center gap-2 text-sm font-medium underline underline-offset-4 hover:text-brand focus-visible:outline-2 focus-visible:outline-brand"
-      >
-        <CreditCard aria-hidden="true" className="size-4" />
-        Or try the Stripe test checkout (no real charge)
-      </a>
     </div>
   );
 }

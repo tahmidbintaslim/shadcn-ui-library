@@ -5,7 +5,7 @@ import { expect, it } from "vitest";
 import { LaunchDemo } from "./launch-demo";
 
 it("walks through what the waitlist does and says nothing was stored", () => {
-  render(<LaunchDemo checkoutHref="https://buy.stripe.com/test_x" />);
+  render(<LaunchDemo />);
   fireEvent.change(screen.getByLabelText("Email address"), { target: { value: "demo@example.invalid" } });
   fireEvent.submit(screen.getByLabelText("Email address").closest("form")!);
   const status = screen.getByRole("status");
@@ -15,20 +15,20 @@ it("walks through what the waitlist does and says nothing was stored", () => {
 });
 
 it("rejects a bad email with a clear message", () => {
-  render(<LaunchDemo checkoutHref="https://buy.stripe.com/test_x" />);
+  render(<LaunchDemo />);
   fireEvent.change(screen.getByLabelText("Email address"), { target: { value: "nope" } });
   fireEvent.submit(screen.getByLabelText("Email address").closest("form")!);
   expect(screen.getByRole("status").textContent).toMatch(/doesn't look right/);
 });
 
-it("links to the Stripe test checkout", () => {
-  render(<LaunchDemo checkoutHref="https://buy.stripe.com/test_x" />);
-  expect(screen.getByRole("link", { name: /test checkout/i }).getAttribute("href")).toBe("https://buy.stripe.com/test_x");
+it("shows no checkout link on the homepage demo", () => {
+  render(<LaunchDemo />);
+  expect(screen.queryByRole("link")).toBeNull();
 });
 
 
 it("renders inert controls before hydration and never serializes the sample email", async () => {
-  const el = <LaunchDemo checkoutHref="https://buy.stripe.com/test_x" />;
+  const el = <LaunchDemo />;
   const host = document.createElement("div");
   host.innerHTML = renderToString(el);
   document.body.append(host);
