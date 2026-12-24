@@ -37,8 +37,6 @@ import { TEMPLATES } from "./_site/templates";
 
 export const metadata = { alternates: { canonical: "/" } };
 
-// A Stripe test-mode payment link (also used by the demo sites): no real charge is possible.
-const TEST_CHECKOUT = "https://buy.stripe.com/test_28EbJ0ckZ5xd3rgg6l1ck02";
 
 /** What a launch page has to do, and the sections that do it. */
 const JOBS = [
@@ -178,7 +176,7 @@ export default function Home() {
             <div className="relative mx-auto mt-4 flex max-w-md justify-center">
               <CopyCommand command={installCommand("hero-waitlist")} className="h-11 w-full" />
             </div>
-            <LaunchDemo checkoutHref={TEST_CHECKOUT} />
+            <LaunchDemo />
           </DotFieldMotion>
           {/* The product itself, live: real sections stacked into a page. */}
           <div className="mx-auto max-w-6xl px-4 pb-10 sm:px-6 lg:px-8">
@@ -292,7 +290,7 @@ export default function Home() {
               Three working sites, built only from these sections.
             </h2>
             <p className="mt-4 max-w-xl text-muted-foreground">
-              The companies are made up. The waitlists and test checkouts are real.
+              The companies are made up. The waitlist forms work.
             </p>
             <ul className="mt-12 grid gap-5 md:grid-cols-3">
               {DEMOS.map((d) => (
