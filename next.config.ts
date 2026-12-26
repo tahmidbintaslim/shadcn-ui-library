@@ -1,6 +1,19 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Headers that only restrict the browser's guessing and what a link leaks.
+  // No frame or script policy: demo sites, embeds and the registry stay as they are.
+  async headers() {
+    return [
+      {
+        source: "/:path*",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+        ],
+      },
+    ];
+  },
   // The old gallery pages moved into the docs; keep their links working.
   async redirects() {
     return [
